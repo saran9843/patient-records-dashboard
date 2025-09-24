@@ -1,16 +1,32 @@
-# React + Vite
+# 🏥 Patient Records Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **React + Vite** web application to manage patient records.  
+Built as part of an internship project with a focus on **state management, API integration, and UI/UX**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 🔍 **Search Patients** by name with real-time filtering  
+- 👩‍⚕️ **Patient Cards** with details (Name, Age, Contact)  
+- 📑 **Detailed View** using a modal popup  
+- ➕ **Add New Patient** manually (local state)  
+- 📱 **Responsive UI** (mobile-friendly design)  
+- 🎨 Styled using **Tailwind CSS** and custom CSS  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- **Frontend:** React, Vite  
+- **Styling:** Tailwind CSS, CSS Modules  
+- **Routing:** React Router  
+- **Icons:** React Icons  
+- **Deployment:** Vercel / Netlify  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Setup Instructions
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/YOUR_USERNAME/patient-records-dashboard.git
+cd patient-records-dashboard
